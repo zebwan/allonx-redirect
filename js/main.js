@@ -23,6 +23,7 @@
       touchMultiplier: 1.6
     });
     (function raf(time) { lenis.raf(time); requestAnimationFrame(raf); })();
+    window.__lenis = lenis;
   }
 
   var yr = document.getElementById('yr');
